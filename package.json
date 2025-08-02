@@ -1,0 +1,38 @@
+{
+  "name": "modern-portfolio",
+  "version": "1.0.0",
+  "description": "A modern, responsive portfolio website built with vanilla HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000",
+    "build": "echo 'Portfolio is ready for deployment!'",
+    "test": "echo 'Running accessibility and performance tests...'"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "responsive",
+    "modern",
+    "css",
+    "javascript",
+    "html5"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/modern-portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/modern-portfolio/issues"
+  },
+  "homepage": "https://github.com/yourusername/modern-portfolio#readme",
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

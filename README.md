@@ -1,33 +1,66 @@
-# Amazon Clone
+Modern Portfolio Website
 
-This project is a simplified clone of the Amazon.com website, built using HTML and CSS. It replicates the basic layout and some core functionalities of the Amazon homepage.
+This is a beautiful, responsive portfolio website built with modern web technologies.
 
 ## Features
 
-* **Navigation Bar:** Includes the Amazon logo, address section, search bar with category selection, sign-in/account section, orders, and cart.
-* **Panel:** A secondary navigation bar with options like "Today's Deals," "Customer Service," etc.
-* **Hero Section:** A banner section, similar to the one on the Amazon homepage, displaying a promotional message.
-* **Shopping Section:** Displays product categories in a grid layout. Each category box includes an image and a "See more" link.
-* **Footer:** Includes "Back to top" functionality, information sections (Get to Know Us, Make Money with Us, etc.), Amazon logo, and copyright information.
+- 🎨 Modern and clean design
+- 📱 Fully responsive layout
+- 🌙 Dark/Light theme toggle
+- ⚡ Smooth animations and transitions
+- 🎯 Intersection Observer animations
+- 📧 Contact form with validation
+- 🚀 Optimized performance
+- ♿ Accessibility features
+- 🎮 Fun easter eggs
 
 ## Technologies Used
 
-* HTML
-* CSS
-* Font Awesome (for icons)
+- HTML5 (Semantic markup)
+- CSS3 (Custom properties, Grid, Flexbox)
+- Vanilla JavaScript (ES6+)
+- Font Awesome Icons
+- Google Fonts (Inter)
 
-## Getting Started
+## Sections
 
-1.  Clone the repository to your local machine.
-2.  Open the `index.html` file in your web browser.
+1. **Hero** - Eye-catching introduction with typing animation
+2. **About** - Personal information and statistics
+3. **Skills** - Technology stack and expertise
+4. **Projects** - Featured work and portfolio items
+5. **Experience** - Professional timeline
+6. **Contact** - Get in touch form and information
 
+## Customization
 
-## Screenshots
+To customize this portfolio for your own use:
 
-### Homepage
-![image](https://github.com/user-attachments/assets/3c30b959-3578-4061-948a-1557aa119c07)
-![image](https://github.com/user-attachments/assets/648618ac-b2b7-481d-b964-99163745db51)
-![image](https://github.com/user-attachments/assets/22f46e6a-f052-49b8-b771-645580525619)
+1. Update personal information in `index.html`
+2. Replace placeholder images in the `images/` folder
+3. Modify colors in CSS custom properties (`:root` section)
+4. Update project information and links
+5. Configure contact form endpoint
 
+## Performance Features
 
-* This is the main homepage of the Amazon clone. It includes the navigation bar, hero section, and shopping section.
+- Optimized CSS with CSS variables
+- Lazy loading for images
+- Intersection Observer for animations
+- Debounced scroll handlers
+- Minimal JavaScript footprint
+
+## Browser Support
+
+This portfolio supports all modern browsers including:
+- Chrome 60+
+- Firefox 55+
+- Safari 12+
+- Edge 79+
+
+## License
+
+Feel free to use this template for your own portfolio!
+
+---
+
+Built with ❤️ and modern web technologies

@@ -1,223 +1,407 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon.com. Spend less. Smile more</title>
+    <title>Your Name - Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="shortcut icon" href="images/Amazon-logo-meaning.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/portfolio-favicon.png" type="image/x-icon">
 </head>
 
 <body>
-    <header>
-        <div class="navbar" id="navigation-bar">
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
             <div class="nav-logo">
-                <div class="amazon-logo border cursor">
-                </div>
+                <a href="#home">Portfolio</a>
             </div>
-            <div class="nav-address border cursor">
-                <div class="location">
-                    <div class="location-icon">
-                        <i class="fa-solid fa-location-dot"></i>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">Hello, I'm</span>
+                        <span class="name">Your Name</span>
+                        <span class="typing-text"></span>
+                    </h1>
+                    <p class="hero-description">
+                        A passionate full-stack developer creating innovative digital experiences 
+                        that combine beautiful design with powerful functionality.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-secondary">View Work</a>
                     </div>
-                    <div class="country">
-                        <p class="deliver-to">Deliver to</p>
-                        <p class="india">India</p>
+                    <div class="hero-social">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="images/profile-photo.jpg" alt="Profile Photo" class="profile-img">
+                        <div class="floating-icons">
+                            <i class="fab fa-react floating-icon"></i>
+                            <i class="fab fa-js-square floating-icon"></i>
+                            <i class="fab fa-python floating-icon"></i>
+                            <i class="fab fa-node-js floating-icon"></i>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="nav-search">
-                <select class="search-items cursor">
-                    <option>All</option>
-                    <option>Art & Crafts</option>
-                    <option>Books</option>
-                    <option>Beauty & Personal Care</option>
-                    <option>Boys' Fashion</option>
-                    <option>Computers</option>
-                    <option>Electronics</option>
-                    <option>Girl's Fashion</option>
-                    <option>Health & Household</option>
-                    <option>Home & Kitchen</option>
-                    <option>Mens' Fashion</option>
-                    <option>Movies & TV</option>
-                    <option>Sports & Outdoors</option>
-                    <option>Womens' Fashion</option>
-                </select>
-                <input type="text" placeholder="  Search Amazon" class="input-items">
-                <div class="search-icon cursor" id="SearchIcon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-            </div>
-            <div class="signin border cursor">
-                <p class="first">Hello, sign in</p>
-                <p class="second"> Account & Lists</p>
-            </div>
-            <div class="orders border cursor">
-                <p class="first">Returns</p>
-                <p class="second">& Orders</p>
-            </div>
-            <div class="cart border cursor">
-                <div>
-                    <i class="fa-solid fa-cart-shopping"></i>
-                </div>
-                <div>
-                    <p class="second">Cart</p>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
                 </div>
             </div>
         </div>
-        <div class="panel">
-            <div class="panel-all border cursor">
-                <i class="fa-solid fa-bars"></i> All
-            </div>
-            <div class="panel-options">
-                <p class="border cursor">Today's Deals</p>
-                <p class="border cursor">Customer Service</p>
-                <p class="border cursor">Registry</p>
-                <p class="border cursor">Gift Cards</p>
-                <p class="border cursor">Sell</p>
-            </div>
-        </div>
-    </header>
+    </section>
 
-    <div class="hero-section">
-        <div class="msg">
-            <p> You are on amazon.com. You can also shop on Amazon India for millions of products with fast local
-                delivery.
-                <a href="#" class="clickhere"> Click here to go to amazon.in</a>
-            </p>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>I'm a Creative Developer</h3>
+                    <p>
+                        With over 3 years of experience in web development, I specialize in creating 
+                        modern, responsive, and user-friendly applications. I'm passionate about 
+                        clean code, innovative solutions, and continuous learning.
+                    </p>
+                    <p>
+                        My expertise spans across frontend and backend technologies, with a focus on 
+                        React, Node.js, and modern JavaScript frameworks. I enjoy tackling complex 
+                        problems and turning ideas into reality.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>50+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h4>3+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h4>20+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-photo.jpg" alt="About Photo">
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <div class="shopping">
-        <div id="box1" class="box">
-            <div class="container">
-                <h2>Watches</h2>
-                <div class="item-img" style="background-image: url(images/box_img_1.jpg);"></div>
-                <p>See more</p>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-vue"></i>
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>Express.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Others</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-figma"></i>
+                            <span>Figma</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-adobe"></i>
+                            <span>Adobe Suite</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div id="box2" class="box">
-            <div class="container">
-                <h2>Women's Fashion</h2>
-                <div class="item-img" style="background-image: url(images/box_img_2.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box3" class="box">
-            <div class="container">
-                <h2>Beauty Products</h2>
-                <div class="item-img" style="background-image: url(images/box_img_3.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box4" class="box">
-            <div class="container">
-                <h2>Smartphones</h2>
-                <div class="item-img" style="background-image: url(images/box_img_4.png);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box5" class="box">
-            <div class="container">
-                <h2>Laptops</h2>
-                <div class="item-img" style="background-image: url(images/box_img_5.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box6" class="box">
-            <div class="container">
-                <h2>Electronics</h2>
-                <div class="item-img" style="background-image: url(images/box_img_6.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box7" class="box">
-            <div class="container">
-                <h2>Bedding</h2>
-                <div class="item-img" style="background-image: url(images/box_img_7.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box8" class="box">
-            <div class="container">
-                <h2>Cleaning Tools</h2>
-                <div class="item-img" style="background-image: url(images/box_img_8.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-        <div id="box9" class="box">
-            <div class="container">
-                <h2>Home Decor</h2>
-                <div class="item-img" style="background-image: url(images/box_img_9.jpg);"></div>
-                <p>See more</p>
-            </div>
-        </div>
-    </div>
+    </section>
 
-    <footer>
-        <a href="#navigation-bar" id="back-top">
-            <div class="foot-panel-one">Back to top</div>
-        </a>
-
-        <div class="foot-panel-two">
-            <ul>
-                <p>Get to Know Us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>About Amazon</a>
-                <a>Investor Relations</a>
-                <a>Amazon Devices</a>
-                <a>Amazon Science</a>
-
-            </ul>
-            <ul>
-                <p>Make Money with Us</p>
-                <a>Sell products on Amazon</a>
-                <a>Sell on Amazon Business</a>
-                <a>Sell apps on Amazon</a>
-                <a>Become an Affiliate</a>
-                <a>Advertise Your Products</a>
-                <a>Self-Publish with Us</a>
-                <a>Host an Amazon Hub</a>
-            </ul>
-            <ul>
-                <p>Amazon Payment Products</p>
-                <a>Amazon Business Card</a>
-                <a>Shop with Points</a>
-                <a>Reload Your Balance</a>
-                <a>Amazon Currency Converter</a>
-            </ul>
-            <ul>
-                <p>Let Us Help You</p>
-                <a>Amazon and COVID-19</a>
-                <a>Your Account</a>
-                <a>Your Orders</a>
-                <a>Shipping Rates & Policies</a>
-                <a>Returns & Replacements</a>
-                <a>Manage Your Content and Devices</a>
-                <a>Help</a>
-            </ul>
-        </div>
-
-        <div class="foot-panel-three">
-            <div class="foot-logo"></div>
-        </div>
-
-        <div class="foot-panel-four">
-            <div class="options">
-                <a>Conditions of Use</a>
-                <a>Privacy Notice</a>
-                <a>Consumer Health Data Privacy Disclosure</a>
-                <a>Your Ads Privacy Choices</a>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Some of my recent work</p>
             </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-1.jpg" alt="E-commerce Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>A full-stack e-commerce solution with React, Node.js, and MongoDB featuring user authentication, payment integration, and admin dashboard.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-2.jpg" alt="Task Management App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Express</span>
+                            <span>Socket.io</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project-3.jpg" alt="Weather Dashboard">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Dashboard</h3>
+                        <p>A responsive weather application with location-based forecasts, interactive maps, and historical weather data visualization.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>Chart.js</span>
+                            <span>APIs</span>
+                            <span>PWA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <div class="copyright">&copy 1996-2024, Amazon.com, Inc. or its affiliates</div>
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Senior Frontend Developer</h3>
+                        <h4>Tech Company Inc.</h4>
+                        <span class="timeline-date">2022 - Present</span>
+                        <p>Leading frontend development initiatives, mentoring junior developers, and implementing modern React applications with TypeScript.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Developer</h3>
+                        <h4>Digital Agency Ltd.</h4>
+                        <span class="timeline-date">2021 - 2022</span>
+                        <p>Developed and maintained multiple client projects using React, Node.js, and various databases. Collaborated with design teams to create pixel-perfect implementations.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Web Developer</h3>
+                        <h4>StartUp Solutions</h4>
+                        <span class="timeline-date">2020 - 2021</span>
+                        <p>Built responsive websites and web applications using HTML, CSS, JavaScript, and WordPress. Gained experience in agile development methodologies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's talk about your project</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>your.email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>New York, NY</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Your Name. All rights reserved.</p>
+                <p>Built with ❤️ and modern technologies</p>
+            </div>
         </div>
     </footer>
-</body>
 
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
 </html>
